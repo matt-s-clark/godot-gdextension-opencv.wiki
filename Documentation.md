@@ -5,7 +5,7 @@ The long term objective of this extension is to make most of OpenCV accessible i
 ### General design decisions
 * We added CV to the beginning of all classes to better separate from Godot's and your own functionality
 * Methods that have OutputArrays are changed to return said arrays, similar to the python API
-CV's Points and size objects were substituted for Godot's vector2 for simplicity. Any method that receives or returns one of these types will receive or return a vector2 instead.
+* CV's Points and size objects were substituted for Godot's vector2 for simplicity. Any method that receives or returns one of these types will receive or return a vector2 instead.
 * The extension use a dictionary to enable the use of optional parameters and some overriding of functionality. The keys of this dictionary should be the same as the name of the inputs on the c++ reference rewritten to snake case. This reference will include them case by case.
 * All constants will be accessible with the CVConsts class, enumerables should have the same name they have in the c++ reference. They are currently not separated by module.
 # Examples
@@ -194,7 +194,7 @@ Applies a fixed-level threshold to each array element.
 ## CVCascadeClassifier
 Class used to load and apply a resizable feature detector based on shape. More information in (https://docs.opencv.org/4.x/de/d37/group__objdetect__cascade__classifier.html).
 ### Dictionary detect_multi_scale(CVMat image, Dictionary additional_parameters)
-Returns a list of rectangles representing detected objects of different sizes in the input image.
+Detects objects of different sizes in the input image. Returns a dictionary with the following keys: objects – Array of CVRects, num_detections (Only when output_reject_levels is false) – Array of integers, reject_levels (Only when output_reject_levels is true) – Array of Integers, level_weights (Only when output_reject_levels is true) – Array of floats.
 * Additional parameters: scale_factor:Float, min_neighbors: Int, flags: Int, min_size: Vector2, max_size: Vector2, output_reject_levels: Bool
 ### bool empty()
 Returns false if the classifier has been loaded.
