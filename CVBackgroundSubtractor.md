@@ -2,7 +2,7 @@ Classes:
 * CVBackgroundSubtractorKNN
 * CVBackgroundSubtractorMOG2
 
-Used for foreground/background segmentation. [More information here]().
+Used for video motion analysis foreground/background segmentation. [More information here](https://docs.opencv.org/4.x/de/de1/group__video__motion.html).
 
 ## apply
 Prototype: CVMat apply(CVMat image, Dictionary additional_parameters)
