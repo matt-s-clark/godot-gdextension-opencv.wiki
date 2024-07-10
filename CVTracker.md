@@ -4,6 +4,8 @@ Classes:
 * CVTrackerGOTURN
 * CVTrackerKCF
 
+Updates the position of a bounding box in order to track an object in a video. [More information here](https://docs.opencv.org/4.x/d9/df8/group__tracking.html).
+
 ## init
 
 Prototype: void init(CVMat image, CVRect boundingBox)
