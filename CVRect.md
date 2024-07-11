@@ -39,3 +39,8 @@ Helper method used to quickly set rect values.
 Prototype: Vector2 tl()
 
 Returns the top left position of the rect.
+
+## from_values
+Prototype: static CVRect from_values(Variant x, Variant y, Variant width, Variant height)
+
+Returns a rect with the specified values.
