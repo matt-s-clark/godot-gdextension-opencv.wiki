@@ -23,6 +23,13 @@ Prototype: static CVMat dilate(CVMat src, CVMat kernel, Dictionary additional_pa
 
 Dilates an image by using a specific structuring element.
 * Additional parameters: border_type: Int, interactions: Int, anchor: Vector2, border_value: Vector2
+
+## ellipse
+Prototype: static void ellipse(CVMat img, Vector2 center, Vector2 axes, float angle, float startAngle, float endAngle, Dictionary additional_parameters)
+
+Draws an ellipse in the mat with the specified information.
+* Additional parameters: color: Color, thickness: Int, line_type: Int, shift: Int
+
 ## equalize_hist
 Prototype: static CVMat equalize_hist(CVMat src)
 
@@ -62,6 +69,13 @@ Prototype: static CVMat laplacian(CVMat src, int ddepth, Dictionary additional_p
 
 Calculates the Laplacian of an image.
 * Additional parameters: ksize: Int, border_type: Int, scale: Float, delta: Float
+
+## line
+Prototype: static void line(CVMat img, Vector2 pt1, Vector2 pt2, Dictionary additional_parameters)
+
+Draws a line in the image with the specified information.
+* Additional parameters: color: Color, thickness: Int, line_type: Int, shift: Int
+
 ## median_blur
 Prototype: static CVMat median_blur(CVMat src, int ksize)
 
@@ -76,6 +90,17 @@ Prototype: static void rectangle(CVMat img, Dictionary additional_parameters)
 
 Draws a simple, thick, or filled up-right rectangle. You should either pass a Rect or two points to call the method correctly.
 * Additional parameters: rec: CVRect, pt1: Vector2, pt2: Vector2, color: Color, thickness: Int, line_type: Int, shift: Int
+
+
+## resize
+Prototype: static Ref<CVMat> resize(Ref<CVMat> src, Vector2 dsize, Dictionary additional_parameters)
+
+Returns an resized image.
+
+The function resize resizes the image src down to or up to the specified size. Note that the initial dst type or size are not taken into account. Instead, the size and type are derived from the src,dsize,fx, and fy
+* Additional parameters: fx: Float, fy: Float, interpolation: Int
+
+
 ## sobel
 Prototype: static CVMat sobel(CVMat src, int ddepth, int dx, int dy, Dictionary additional_parameters)
 
