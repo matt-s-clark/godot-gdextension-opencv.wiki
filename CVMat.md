@@ -1,4 +1,4 @@
-This class wraps the cv::mat, the main class OpenCV uses to represent images and data. [More information here](https://docs.opencv.org/4.x/d3/d63/classcv_1_1Mat.html#aa3e5a47585c9ef6a0842556739155e3e).
+This class wraps the cv::mat, the main class OpenCV uses to represent images and data. [More information here](https://docs.opencv.org/4.x/d3/d63/classcv_1_1Mat.html).
 ## channels
 Prototype: int channels()
 
